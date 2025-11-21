@@ -1,0 +1,18 @@
+/* CSS personnalisé léger */
+
+/* Boutons principaux */
+.btn-primary {
+    background-color: #e67e22;
+    border-color: #e67e22;
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+    border-color: #d35400;
+}
+
+/* Cards hover effect */
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
